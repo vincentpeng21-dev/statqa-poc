@@ -1,0 +1,4 @@
+[theme]
+primaryColor = "#2F5D8A"
+[server]
+headless = true
